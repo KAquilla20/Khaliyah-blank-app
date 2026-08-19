@@ -16,7 +16,7 @@ choice = option
 if option == "66821":
     option2 = st.selectbox(
         "What insurance does the patient have?",
-        ("MCR Allowable", "Commerical"),
+        ("MCR Allowable", "Commercial"),
         index=None,
         placeholder="Select Modifier."
     )
@@ -32,15 +32,17 @@ if option == "66821":
 
     z = float(choice21)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
 
+    equation2 = z + 0
 
     if st.button("Calculate Price"):
        if d >= z:
-           result = z
+           result = equation2
+           st.success(f"Result: {equation2}")
        else: z > d
        result2 = equation
        st.success(f"Result: {equation}")
@@ -49,7 +51,7 @@ if option == "66821":
 elif option == "67031":
     option2 = st.selectbox(
         "What insurance does the patient have?",
-        ("MCR Allowable", "Commerical"),
+        ("MCR Allowable", "Commercial"),
         index=None,
         placeholder = "Select Modifier."
     )
@@ -62,12 +64,12 @@ elif option == "67031":
         choice31 = "385.47"
    
     else:
-        choice31 = "431.87"
+        choice31 = "501.11"
 
 
     z = float(choice31)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
@@ -98,14 +100,14 @@ elif option == "67105":
 
 
     if option2 == "MCR Allowable":
-        choice41 = "599.17"
+        choice41 = "264.89"
     else:
-        choice41 = "778.92"
+        choice41 = "344.36"
 
 
     z = float(choice41)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
@@ -138,12 +140,12 @@ elif option == "67110":
     if option2 == "MCR Allowable":
         choice51 = "882.45"
     else:
-        choice51 = "11147.19"
+        choice51 = "1147.19"
 
 
     z = float(choice51)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
@@ -181,7 +183,7 @@ elif option == "67145":
 
     z = float(choice61)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
@@ -199,7 +201,7 @@ elif option == "67145":
         st.success(f"Result: {equation}")
 
 
-elif option == "67120":
+elif option == "67210":
     option2 = st.selectbox(
         "What insurance does the patient have?",
         ("MCR Allowable", "Commercial"),
@@ -219,7 +221,7 @@ elif option == "67120":
 
     z = float(choice71)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
@@ -257,7 +259,7 @@ elif option == "67228":
 
     z = float(choice81)
     d = st.number_input("Enter Deductible Amount: ")
-    c = st.number_input("Enter Coinsurance Amount: ")
+    c = st.number_input("Enter Coinsurance Percentage: ")
 
 
     equation = d + ((z-d)*(c/100))
